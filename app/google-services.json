@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "560390203674",
+    "project_id": "leftovercook",
+    "storage_bucket": "leftovercook.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:560390203674:android:ca961157f64117bcbce4a3",
+        "android_client_info": {
+          "package_name": "com.example.firstapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVwA8fQglSfl4qqJntjWxj5kaFM1dmj4w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
